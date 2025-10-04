@@ -1,0 +1,33 @@
+multiservice-transcription/
+├─ .env.example
+├─ .gitignore
+├─ README.md                # (the one you already have)
+├─ package.json             # root – scripts, dev deps, etc.
+├─ server/
+│   ├─ server.js
+│   ├─ routes/
+│   │   └─ transcribe.js
+│   ├─ services/
+│   │   ├─ elevateai.js
+│   │   ├─ assemblyai.js
+│   │   ├─ whisper.js
+│   │   └─ youtube.js
+│   ├─ utils/
+│   │   └─ selectService.js
+│   └─ transcripts/          # generated files (git‑ignore)
+├─ client/
+│   ├─ package.json
+│   ├─ public/
+│   │   └─ index.html
+│   └─ src/
+│       ├─ index.js
+│       ├─ App.jsx
+│       ├─ components/
+│       │   ├─ UploadTab.jsx
+│       │   ├─ YouTubeTab.jsx
+│       │   ├─ ProgressBar.jsx
+│       │   ├─ FormatSelector.jsx
+│       │   └─ ServiceSelector.jsx
+│       └─ styles/
+│           └─ App.css
+└─ Dockerfile
